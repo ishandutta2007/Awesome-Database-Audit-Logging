@@ -59,78 +59,78 @@ The global **Database Activity Monitoring (DAM) & Audit Logging** market is esti
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern data exploration and visualization platform used to build executive compliance dashboards over archived database audit logs stored in ClickHouse, DuckDB, or Trino.
 
-- **[MinIO (Object Lock WORM)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO (Object Lock WORM)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance Kubernetes-native S3 object storage supporting SEC 17a-4(f) compliant Object Lock (Write-Once-Read-Many) so database audit log archives cannot be altered or deleted.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics tool enabling security and compliance teams to query, visualize, and schedule alerts on structured SQL audit log tables.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   Open-source OpenTelemetry-native observability platform backed by ClickHouse for ingesting, filtering, and alerting on high-volume structured database audit logs.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally scalable, multi-tenant log aggregation system inspired by Prometheus, storing compressed database audit logs in S3/GCS object storage with LogQL querying in Grafana.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation framework for auditing host-level database configuration files, binary integrity, and OS user access on database servers.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   Cloud-native, Parquet-backed open-source observability platform capable of ingesting and querying massive volumes of structured database audit logs at low storage cost.
 
-- **[Vector (Datadog)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (Datadog)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance, memory-safe telemetry pipeline written in Rust for tailing database audit files, scrubbing sensitive SQL bind parameters, and shipping logs to SIEM or S3 sinks.
 
-- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Leading open-source identity-aware access proxy recording full interactive SQL sessions, individual queries, and user identity metadata across PostgreSQL, MySQL, MongoDB, and MSSQL.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform ingesting database audit logs (`pgAudit`, MySQL/MariaDB, MongoDB, Oracle) with out-of-the-box PCI-DSS, HIPAA, NIST, and GDPR alerting rules.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Apache 2.0-licensed distributed search and SIEM analytics engine ideal for indexing, querying, and retaining high-volume JSON database audit logs with Sigma detection rules.
 
-- **[Debezium](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Distributed Change Data Capture (CDC) platform streaming immutable row-level before/after database change events with transaction metadata into Kafka for downstream audit lakes.
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Context-aware PII detection and anonymization engine for scrubbing sensitive literals from raw SQL query strings inside log shipping pipelines before SIEM ingestion.
 
-- **[Sigma Rules (SigmaHQ)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma Rules (SigmaHQ)](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Vendor-agnostic open signature format enabling security teams to write database intrusion and privilege-escalation detection rules once and deploy them across Wazuh, OpenSearch, and Splunk.
 
-- **[MariaDB Audit Plugin](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB Audit Plugin](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   Built-in open-source audit plugin for MariaDB and MySQL tracking user logins, failed authentication attempts, DDL/DML queries, and table accesses.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   Lightweight, high-speed log processor and forwarder written in C for tailing database audit logs, parsing JSON/syslog formats, and routing events to SIEMs.
 
-- **[Graylog](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Scalable open-source log management and SIEM platform offering structured parsing pipelines, role-based access control, and long-term archival for database audit trails.
 
-- **[HashiCorp Boundary](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[HashiCorp Boundary](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
   Identity-based privileged access management tool providing session brokering and connection audit trails across private database networks.
 
-- **[pgAudit (PostgreSQL Audit Extension)](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit (PostgreSQL Audit Extension)](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   The industry-standard open-source PostgreSQL extension providing detailed session and object-level SQL audit logging via standard PostgreSQL logging facilities for regulatory compliance.
 
-- **[JaVers](https://github.com/javers/javers)** [![GitHub stars](https://img.shields.io/github/stars/javers/javers?style=social&color=white)](https://github.com/javers/javers/stargazers)  
+- **[JaVers](https://github.com/javers/javers)** [![GitHub_Stars](https://img.shields.io/github/stars/javers/javers?style=social&color=white)](https://github.com/javers/javers/stargazers)  
   Popular open-source object auditing and diff framework for Java/Spring applications automatically recording entity state changes, authors, and commit histories in SQL or MongoDB.
 
-- **[Percona Audit Log Plugin (`percona-server`)](https://github.com/percona/percona-server)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+- **[Percona Audit Log Plugin (`percona-server`)](https://github.com/percona/percona-server)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
   Open-source MySQL/Percona Server audit logging plugin recording connection events, query executions, and administrative actions in structured JSON or XML formats.
 
-- **[Temporal Tables (`temporal_tables`)](https://github.com/arkhipov/temporal_tables)** [![GitHub stars](https://img.shields.io/github/stars/arkhipov/temporal_tables?style=social&color=white)](https://github.com/arkhipov/temporal_tables/stargazers)  
+- **[Temporal Tables (`temporal_tables`)](https://github.com/arkhipov/temporal_tables)** [![GitHub_Stars](https://img.shields.io/github/stars/arkhipov/temporal_tables?style=social&color=white)](https://github.com/arkhipov/temporal_tables/stargazers)  
   PostgreSQL extension maintaining full row-level change history (`sys_period` valid-time tables) to audit every historical version of modified records.
 
-- **[Hoop.dev](https://github.com/hoophq/hoop)** [![GitHub stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
+- **[Hoop.dev](https://github.com/hoophq/hoop)** [![GitHub_Stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
   Open-source identity-aware database access gateway featuring zero-trust session auditing, query output PII redaction, and Slack-based Just-in-Time approval logs.
 
-- **[pg_stat_monitor (Percona)](https://github.com/percona/pg_stat_monitor)** [![GitHub stars](https://img.shields.io/github/stars/percona/pg_stat_monitor?style=social&color=white)](https://github.com/percona/pg_stat_monitor/stargazers)  
+- **[pg_stat_monitor (Percona)](https://github.com/percona/pg_stat_monitor)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/pg_stat_monitor?style=social&color=white)](https://github.com/percona/pg_stat_monitor/stargazers)  
   PostgreSQL query performance and telemetry extension tracking query execution statistics, user IDs, client IPs, and histogram latency metrics.
 
 ---
